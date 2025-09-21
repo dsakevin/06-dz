@@ -1,0 +1,9 @@
+//ДЗ Урок 6
+
+func getTextSize(_ text: String, completion: (Int) -> Void) {
+    completion(text.count)
+}
+
+getTextSize("Привет!") {length in
+    print("Длина строки: \(length)")
+}
